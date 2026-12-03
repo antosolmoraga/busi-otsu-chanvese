@@ -1,0 +1,11 @@
+# Rangos compatibles con las versiones preinstaladas en Google Colab, para que la
+# instalación no fuerce reiniciar el entorno. Las versiones exactas de cada
+# ejecución quedan registradas en results/entorno.txt.
+numpy>=1.26,<3
+scipy>=1.13,<2
+scikit-image>=0.24,<0.28   # binary_erosion se elimina en 0.28
+pandas>=2.2,<4
+matplotlib>=3.8,<4
+pillow>=10,<13
+datasets>=3,<5
+pytest>=8                  # solo para tests/
