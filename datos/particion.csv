@@ -1,0 +1,27 @@
+particion,image_id,clase
+exploracion,malignant (190),malignant
+exploracion,benign (73),benign
+exploracion,benign (61),benign
+exploracion,benign (307),benign
+exploracion,malignant (36),malignant
+exploracion,malignant (143),malignant
+validacion,benign (265),benign
+validacion,benign (319),benign
+validacion,benign (231),benign
+validacion,benign (145),benign
+validacion,malignant (171),malignant
+validacion,malignant (122),malignant
+validacion,malignant (166),malignant
+validacion,malignant (76),malignant
+prueba,benign (163),benign
+prueba,benign (50),benign
+prueba,benign (181),benign
+prueba,benign (242),benign
+prueba,benign (291),benign
+prueba,benign (401),benign
+prueba,malignant (154),malignant
+prueba,malignant (192),malignant
+prueba,malignant (109),malignant
+prueba,malignant (66),malignant
+prueba,malignant (38),malignant
+prueba,malignant (173),malignant
