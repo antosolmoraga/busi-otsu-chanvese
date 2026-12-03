@@ -2,7 +2,7 @@
 
 **IBM2101 – Imágenes Biomédicas · Pontificia Universidad Católica de Chile · 2do semestre 2026**
 
-**Integrantes:** INTEGRANTE 1, INTEGRANTE 2, INTEGRANTE 3
+**Integrantes:** Matías Molina, Antonia Moraga, Fernanda Pardo y Maia Viva
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/antosolmoraga/busi-otsu-chanvese/blob/entrega-final/main.ipynb)
 
